@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" fill="none">
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#148be2" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#46c8ff"/>
+      <stop offset=".5" stop-color="#1985e3" stop-opacity=".2"/>
+      <stop offset=".78" stop-color="#46c8ff"/>
+      <stop offset="1" stop-color="#148be2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".14" y1="0" x2=".78" y2="1">
+      <stop stop-color="#e3faff"/><stop offset=".26" stop-color="#5bcfff"/>
+      <stop offset=".66" stop-color="#177cce"/><stop offset="1" stop-color="#96ebff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1=".1" x2=".85" y2="1">
+      <stop stop-color="#3996c9"/><stop offset=".35" stop-color="#11467e"/>
+      <stop offset=".77" stop-color="#0a2f57"/><stop offset="1" stop-color="#1977b3"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#018afa" stop-opacity=".58"/><stop offset="1" stop-color="#018afa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" x="10" y="2">
+      <circle r=".9" cx="8" cy="8" fill="#74ceff" opacity=".32"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="soft"><ellipse cx="250" cy="130" rx="250" ry="130" fill="url(#fade)"/></mask>
+    <filter id="lit" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="shield" d="M250 52C268 65 293 75 314 78V119C314 162 288 191 250 207C212 191 186 162 186 119V78C207 75 232 65 250 52Z"/>
+    <path id="sound" d="M8 128v4M13 126v8M18 124v12M23 127v6M28 122v16M33 114v32M38 121v18M43 124v12M48 112v36M53 101v58M58 117v26M63 108v44M68 118v24M73 125v10M78 121v18M83 116v28M88 105v50M93 84v92M98 68v124M103 91v78M108 112v36M113 120v20M118 102v56M123 86v88M128 111v38M133 119v22M138 112v36M143 103v54M148 119v22M153 110v40M158 98v64M163 114v32M168 122v16M173 113v34M178 98v64M322 121v18M327 116v28M332 107v46M337 115v30M342 124v12M347 117v26M352 104v52M357 116v28M362 121v18M367 123v14M372 112v36M377 94v72M382 74v112M387 86v88M392 105v50M397 96v68M402 109v42M407 119v22M412 125v10M417 121v18M422 113v34M427 118v24M432 103v54M437 96v68M442 116v28M447 121v18M452 111v38M457 121v18M462 124v12M467 127v6M472 125v10M477 128v4M482 128v4M487 129v2M492 128v4" stroke="url(#wave)" stroke-width="2.4" stroke-linecap="round"/>
+  </defs>
+  <rect width="500" height="260" fill="url(#grid)" mask="url(#soft)"/>
+  <ellipse cx="250" cy="130" rx="158" ry="130" fill="url(#halo)"/>
+  <g stroke="#58bfff">
+    <circle cx="250" cy="130" r="117" opacity=".18" stroke-dasharray="1 6"/>
+    <circle cx="250" cy="130" r="102" opacity=".18"/>
+    <circle cx="250" cy="130" r="90" opacity=".34" stroke-dasharray="52 10 3 12 100 40 8 58"/>
+  </g>
+  <use href="#sound" filter="url(#lit)"/>
+  <use href="#sound" opacity=".92"/>
+  <use href="#shield" stroke="#3abaff" stroke-width="6" filter="url(#lit)" opacity=".55"/>
+  <use href="#shield" fill="url(#glass)" stroke="url(#edge)" stroke-linejoin="round" stroke-width="2.5"/>
+  <use href="#shield" stroke="url(#edge)" stroke-width="1.4" transform="translate(25 13) scale(.9)" opacity=".72"/>
+  <path d="M250 61C267 73 289 81 306 84V120C306 145 292 176 250 198Z" fill="#051b38" opacity=".22"/>
+  <g stroke="#beedff" stroke-width="5" stroke-linejoin="round">
+    <path d="M234 121V110a16 16 0 0 1 32 0v11"/>
+    <rect x="225" y="119" width="50" height="39" rx="7" fill="#cbf3ff" stroke-width="2"/>
+  </g>
+  <path d="M250 136v9" stroke="#11416a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="250" cy="135" r="5" fill="#11416a"/>
+</svg>
