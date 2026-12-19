@@ -44,10 +44,30 @@
   <use href="#shield" fill="url(#glass)" stroke="url(#edge)" stroke-linejoin="round" stroke-width="2.5"/>
   <use href="#shield" stroke="url(#edge)" stroke-width="1.4" transform="translate(25 13) scale(.9)" opacity=".72"/>
   <path d="M250 61C267 73 289 81 306 84V120C306 145 292 176 250 198Z" fill="#051b38" opacity=".22"/>
-  <g stroke="#beedff" stroke-width="5" stroke-linejoin="round">
-    <path d="M234 121V110a16 16 0 0 1 32 0v11"/>
-    <rect x="225" y="119" width="50" height="39" rx="7" fill="#cbf3ff" stroke-width="2"/>
+  <!-- Legal pages select their icon with a URL fragment. Privacy keeps the lock. -->
+  <style>
+    .symbol, .symbol:target ~ .lock { display: none }
+    .symbol:target { display: inline }
+  </style>
+  <g id="terms" class="symbol" stroke="#cbf3ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M228 98Q228 94 232 94H258L273 109V151Q273 155 269 155H232Q228 155 228 151Z" fill="#163f67"/>
+    <path d="M257 95V110H272M238 119H262M238 129H259M238 139H252"/>
   </g>
-  <path d="M250 136v9" stroke="#11416a" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="250" cy="135" r="5" fill="#11416a"/>
+  <g id="license" class="symbol" stroke="#cbf3ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="263" cy="112" r="16"/>
+    <path d="M251 124 224 151M231 144l9 9M240 135l6 6"/>
+    <circle cx="267" cy="108" r="3" fill="#cbf3ff" stroke="none"/>
+  </g>
+  <g id="refunds" class="symbol" stroke="#cbf3ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M227 108A29 29 0 1 1 222 135M227 94V109H242"/>
+    <path d="M258 117C256 113 242 112 242 120C242 127 258 124 258 132C258 140 245 140 241 135M250 109V114M250 139V144" stroke-width="3.6"/>
+  </g>
+  <g class="lock">
+    <g stroke="#beedff" stroke-width="5" stroke-linejoin="round">
+      <path d="M234 121V110a16 16 0 0 1 32 0v11"/>
+      <rect x="225" y="119" width="50" height="39" rx="7" fill="#cbf3ff" stroke-width="2"/>
+    </g>
+    <path d="M250 136v9" stroke="#11416a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="250" cy="135" r="5" fill="#11416a"/>
+  </g>
 </svg>

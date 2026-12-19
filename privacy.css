@@ -1,4 +1,4 @@
-/* Standalone policy styles. The other legal pages use styles.css. */
+/* Shared by Privacy, Terms, License, and Refunds. */
 :root {
   color-scheme: dark;
   --base: #060e19;
@@ -95,7 +95,7 @@ svg {
 }
 .intro img { width: 100%; height: auto; }
 h1, h2, p, ul { margin: 0; }
-h1 { font-size: clamp(3rem, 5vw, 4rem); letter-spacing: -.055em; line-height: 1.12; }
+h1 { text-wrap: balance; font-size: clamp(3rem, 5vw, 4rem); letter-spacing: -.055em; line-height: 1.12; }
 .intro p { max-width: 60ch; margin-top: 18px; color: var(--body); font-size: 1.125rem; line-height: 1.65; }
 strong { color: var(--text); font-weight: 600; }
 .dates {
@@ -152,8 +152,9 @@ section { scroll-margin-top: 32px; }
 section:focus { outline: none; }
 section + section { border-top: 1px solid var(--rule); margin-top: 36px; padding-top: 36px; scroll-margin-top: 0; }
 h2 { color: var(--text); font-size: clamp(1.45rem, 2.2vw, 1.8125rem); line-height: 1.24; letter-spacing: -.035em; text-wrap: balance; }
-article p, article ul, address { margin-top: 16px; }
-article ul { padding-left: 1.3em; }
+article p, article ul, article ol, address { margin-top: 16px; }
+article ul, article ol { padding-left: 1.3em; margin-bottom: 0; }
+article ol li::marker { font-weight: 600; }
 li { padding-left: .35em; }
 li + li { margin-top: 10px; }
 li::marker { color: var(--accent); }
@@ -210,7 +211,7 @@ footer a { padding-block: 9px; }
   article { padding-top: 32px; }
   section + section { margin-top: 28px; padding-top: 28px; }
   .enhanced section { scroll-margin-top: 54px; }
-  .enhanced #recordings { scroll-margin-top: 86px; }
+  .enhanced article > section:first-of-type { scroll-margin-top: 86px; }
   footer { flex-wrap: wrap; gap: 6px 20px; font-size: .8125rem; }
   footer nav { flex-wrap: wrap; gap: 6px 18px; }
 }
@@ -223,6 +224,7 @@ footer a { padding-block: 9px; }
   .dates span + span { border: 0; padding: 0; margin-top: 2px; }
 }
 @media screen and (max-width: 370px) {
+  h1 { font-size: clamp(2.125rem, 11vw, 2.6rem); }
   .brand small { display: none; }
   .brand { gap: 6px; }
   .portal { padding-inline: 8px; }
@@ -240,9 +242,12 @@ footer a { padding-block: 9px; }
   h2 { font-size: 14pt; break-after: avoid; }
   .intro p { font-size: 10pt; max-width: none; line-height: 1.4; }
   li + li { margin-top: 4pt; }
-  .dates, .intro p, article p, article ul, address { margin-top: 6pt; }
+  .dates, .intro p, article p, article ul, article ol, address { margin-top: 6pt; }
   article { padding: 0; max-width: none; }
   section + section { margin-top: 9pt; padding-top: 9pt; }
   p, li, address { orphans: 3; widows: 3; }
   #contact { break-inside: avoid; }
+  /* Keep the refund instructions and support address on one sheet. */
+  .refund-policy section + section { margin-top: 6pt; padding-top: 6pt; }
+  .refund-policy article :is(p, ol, address) { margin-top: 4pt; }
 }
