@@ -38,13 +38,16 @@ The homepage uses `*-versionless.png` copies of Transcribe and Editor; the
 editor screenshot is available in an expandable preview. AI Insights uses an
 accessible HTML/CSS illustration populated with clearly labeled fictional
 output excerpts, with its sample transcript available below the illustration.
-The simplified homepage layout is scoped in `homepage.css`; shared styles and
-the existing guide/legal pages are unchanged. The original slogan is retained
+The homepage uses `homepage.css`. The legal pages use `privacy.css`. The original slogan is retained
 at a smaller responsive size, with additional paint space for gradient-text
-descenders. Release 4.3.5 appears in the improvements section and application
-metadata. The update cards lead with Memory & CPU, followed by the release
-note about AI Insights improvements and a stable download link for 4.3.1 apps
+descenders. Release 4.3.6 appears in the improvements section and application
+metadata. The update cards lead with Memory & CPU, followed by notes on the updated
+Windows license agreement, AI Insights, and a download link for 4.3.1 apps
 whose in-app updater is blocked. The Insights example includes a Key Points
 excerpt from its fictional transcript.
 
 The `assets` folder is already included, so this package can be deployed directly.
+
+The Windows agreement appears in `windows-eula.html`. Both license pages
+link to `assets/vidrick-windows-eula-4.3.6.txt`, an exact copy of the Windows
+setup agreement. Keep previous downloads available when adding a new revision.

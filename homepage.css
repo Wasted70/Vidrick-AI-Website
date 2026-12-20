@@ -53,7 +53,7 @@ body.marketing-home{background:radial-gradient(ellipse at 80% 5%,#10334b 0,trans
 .release-notes p{font-size:clamp(15px,1.2vw,16px);line-height:1.7;color:#a4bbcd;margin:0}
 .release-notes p+p{margin-top:16px}
 .marketing-home .release-notes .update-recovery{font-size:14px}
-.update-recovery a{color:#bfdef0;text-decoration:underline;text-underline-offset:4px}
+.release-notes a{color:#bfdef0;text-decoration:underline;text-underline-offset:4px}
 .workflow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .workflow-grid article{scroll-margin-top:120px}
 .step-number{font-size:13px;font-weight:600;color:#75caff;display:inline-flex;align-items:center;gap:10px}
