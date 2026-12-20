@@ -1,0 +1,2 @@
+# Preserve the exact bytes of the license displayed in Windows setup.
+assets/vidrick-windows-eula-3.3.0.txt -text

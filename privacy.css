@@ -98,6 +98,48 @@ h1, h2, p, ul { margin: 0; }
 h1 { text-wrap: balance; font-size: clamp(3rem, 5vw, 4rem); letter-spacing: -.055em; line-height: 1.12; }
 .intro p { max-width: 60ch; margin-top: 18px; color: var(--body); font-size: 1.125rem; line-height: 1.65; }
 strong { color: var(--text); font-weight: 600; }
+.license-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: center;
+  margin-top: 20px;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.license-links a, .license-support a { color: var(--accent); text-underline-offset: .23em; }
+.license-links a:hover, .license-support a { text-decoration: underline; }
+.license-links a:first-child {
+  padding: 9px 15px;
+  border: 1px solid #3a7497;
+  border-radius: 9px;
+  background: #0d2b42;
+  color: #d6f2ff;
+}
+.license-links a:first-child:hover { background: #123e5c; text-decoration: none; }
+.license-links a + a { padding-block: 8px; }
+.license-support {
+  grid-column: 2;
+  color: var(--body);
+  border-top: 1px solid var(--rule);
+  padding-top: 20px;
+  font-size: .95rem;
+  overflow-wrap: anywhere;
+}
+.windows-eula .reading { row-gap: 32px; }
+@media screen {
+  .windows-eula h1 span {
+    display: block;
+    margin-bottom: 10px;
+    font-size: .9375rem;
+    font-weight: 600;
+    letter-spacing: .015em;
+    color: var(--accent);
+  }
+}
+@media screen and (min-width: 801px) {
+  .windows-eula #sections a { padding-block: 5px; }
+}
 .dates {
   display: flex;
   align-items: center;
@@ -181,6 +223,7 @@ footer a { padding-block: 9px; }
   .intro img { display: none; }
   .intro p { margin-top: 14px; }
   .reading { display: block; padding-block: 0 52px; }
+  .license-support { margin-top: 30px; }
   .contents { position: static; overflow: visible; max-height: none; padding-block: 18px; border-bottom: 1px solid var(--rule); }
   .enhanced .contents { position: sticky; top: 0; background: var(--base); padding: 0; }
   .enhanced .contents-title, #print:not([hidden]) { display: none; }
@@ -234,7 +277,12 @@ footer a { padding-block: 9px; }
   @page { margin: 0.45in 0.5in; }
   body { font: 10pt/1.4 Arial, sans-serif; }
   .wrap { width: 100%; }
-  .site-header nav, .skip, .contents, .intro img, footer, .brand-mark { display: none; }
+  .site-header nav, .skip, .contents, .intro img, footer, .brand-mark,
+  .license-links, .license-support, .windows-eula .intro p { display: none; }
+  .windows-eula h2 { font-size: 12pt; }
+  .windows-eula li + li { margin-top: 2pt; }
+  .windows-eula section + section { margin-top: 5pt; padding-top: 5pt; }
+  .windows-eula article :is(p, ul) { margin-top: 4pt; }
   .site-header .wrap { min-height: 0; padding-bottom: 8pt; }
   .intro { background: none; }
   .intro .wrap, .reading { display: block; padding-block: 8pt; }
