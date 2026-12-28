@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Get help with Vidrick AI Transcriber on iPhone, iPad and Mac. Manage subscriptions, save transcripts and learn how the app handles your recordings.">
+  <meta name="theme-color" content="#06101c">
+  <title>Support and privacy for iPhone, iPad and Mac | Vidrick AI Transcriber</title>
+  <style>
+    :root {
+      --navy: #06101c;
+      --cyan: #64e3ff;
+      --link: #006680;
+      --ink: #102539;
+      --text: #374d60;
+      --muted: #506678;
+      --rule: #d8e3eb;
+      --paper: #fff;
+      --tint: #eff9fc;
+      --gutter: clamp(1rem, 5vw, 4rem);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--text);
+      font: 1.025rem/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .wrap { width: min(68rem, 100% - 2 * var(--gutter)); margin-inline: auto; }
+    h1, h2, h3, p, ol, ul { margin: 0; }
+    h1, h2, h3 { line-height: 1.16; text-wrap: balance; }
+    h2, h3, strong { color: var(--ink); }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.05rem); letter-spacing: -.035em; }
+    h3 { margin-block: 1.35rem .4rem; font-size: 1.12rem; line-height: 1.35; }
+    h2 + p, p + p { margin-top: .75rem; }
+    a { color: var(--link); font-weight: 600; text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+    section:focus, main:focus { outline: none; }
+    .skip {
+      position: absolute; z-index: 2; inset: .6rem auto auto .6rem; transform: translateY(-180%);
+      padding: .6rem 1rem; color: var(--navy); background: var(--paper);
+    }
+    .skip:focus { transform: translateY(0); }
+    header { color: white; background: var(--navy); }
+    .bar, .brand, .hero, footer .wrap { display: flex; align-items: center; }
+    .bar, .hero, footer .wrap { justify-content: space-between; gap: 1rem; }
+    .bar { padding-block: 1rem; border-bottom: 1px solid #233648; }
+    .brand { gap: .7rem; font-size: 1.1rem; font-weight: 650; letter-spacing: -.02em; line-height: 1.2; }
+    .brand img { flex: none; }
+    .bar a {
+      color: var(--cyan); font-size: .925rem;
+      padding-block: .65rem; flex-shrink: 0;
+    }
+    .hero { padding-block: clamp(2.1rem, 5vw, 3.6rem); }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 650; letter-spacing: -.05em; }
+    h1 span { color: var(--cyan); }
+    .hero p { color: #c0d1df; font-size: clamp(1.05rem, 2vw, 1.25rem); margin-top: .65rem; }
+    .wave { width: 32%; height: auto; margin-right: 1%; }
+    .layout {
+      display: grid; grid-template-columns: 14rem minmax(0, 1fr); align-items: start;
+      gap: clamp(2.4rem, 6vw, 6rem); padding-block: clamp(2rem, 5vw, 3.5rem);
+    }
+    nav { position: sticky; top: 2rem; }
+    nav p { font-size: .75rem; font-weight: 700; letter-spacing: .105em; text-transform: uppercase; color: var(--muted); }
+    nav ul { display: grid; gap: .2rem; list-style: none; margin-top: .7rem; padding: 0; }
+    nav a {
+      display: flex; align-items: center; gap: .7rem;
+      min-height: 2.85rem; padding: .55rem .75rem; border-radius: .45rem;
+      color: var(--text); line-height: 1.35; font-size: .95rem; text-decoration: none;
+    }
+    nav a svg { flex: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--link); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    nav a:hover, nav a:focus-visible { background: var(--tint); color: var(--link); text-decoration: underline; }
+    .layout:has(#start:target) a[href="#start"],
+    .layout:has(#subscriptions:target) a[href="#subscriptions"],
+    .layout:has(#privacy:target) a[href="#privacy"],
+    .layout:has(#support:target) nav a[href="#support"] { background: var(--tint); color: var(--link); box-shadow: inset 3px 0 0 var(--link); }
+    main { max-width: 45rem; }
+    section + section {
+      margin-top: 2.35rem; padding-top: 2.2rem; border-top: 1px solid var(--rule);
+    }
+    ol { padding-left: 1.7rem; margin-top: 1rem; }
+    ol li { padding-left: .45rem; }
+    ol li + li { margin-top: .8rem; }
+    ol li::marker { color: var(--link); font-weight: 700; font-variant-numeric: tabular-nums; }
+    .tip { margin-top: 1.25rem; background: var(--tint); border-left: 3px solid #1498b5; padding: .85rem 1.1rem; }
+    .email { display: inline-block; padding-block: .55rem; font-size: clamp(1.1rem, 4vw, 1.4rem); }
+    footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+    footer .wrap { padding-block: 1.1rem; flex-wrap: wrap; }
+    footer a { padding-block: .6rem; }
+    @media (max-height: 24rem) { nav { position: static; } }
+    @media (max-width: 49rem) {
+      .layout { display: block; padding-top: 1.5rem; }
+      nav { position: static; border-bottom: 1px solid var(--rule); padding-bottom: 1rem; margin-bottom: 1.75rem; }
+      nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      nav a { font-size: .925rem; padding-inline: .5rem; gap: .5rem; }
+      .wave { width: 24%; }
+    }
+    @media (max-width: 34rem) {
+      .wave { display: none; }
+      .bar { flex-wrap: wrap; gap: .25rem .8rem; padding-block: .8rem; }
+      .brand { font-size: .98rem; gap: .45rem; }
+      .brand img { width: 2rem; height: 2rem; }
+      .bar a { font-size: .875rem; }
+      .hero { padding-block: 1.85rem; }
+      body { font-size: 1rem; }
+      nav a { padding-inline: .35rem; }
+      ol { padding-left: 1.35rem; }
+    }
+    @media (max-width: 21.5rem) {
+      .brand span { max-width: 7.5rem; }
+      nav a svg { display: none; }
+    }
+    @media print {
+      header, .bar, .hero p, h1 span { color: #000; background: white; }
+      .layout { display: block; }
+      .bar a, nav, .wave, footer, .skip { display: none; }
+      .wrap, main { width: 100%; max-width: none; }
+      .hero, .layout { padding-block: 1rem; }
+      h2, h3 { break-after: avoid; }
+      p, li { orphans: 3; widows: 3; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <div class="bar">
+        <div class="brand">
+          <img alt="" width="42" height="42" src="data:image/png;base64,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">
+          <span>Vidrick AI Transcriber</span>
+        </div>
+        <a href="#support">Contact support</a>
+      </div>
+      <div class="hero">
+        <div>
+          <h1>Support <span>&amp;</span> privacy</h1>
+          <p>For iPhone, iPad and Mac</p>
+        </div>
+        <svg class="wave" aria-hidden="true" viewBox="0 0 344 112" fill="none" stroke-linecap="round">
+          <defs>
+            <linearGradient id="signal" x1="0" x2="1">
+              <stop stop-color="#477eff" stop-opacity=".45"/>
+              <stop offset=".44" stop-color="#64e3ff"/>
+              <stop offset=".76" stop-color="#64e3ff" stop-opacity=".92"/>
+              <stop offset="1" stop-color="#477eff" stop-opacity=".4"/>
+            </linearGradient>
+          </defs>
+          <path stroke="url(#signal)" stroke-width="5"
+            d="M4 55v2 M14 53v6 M24 49v14 M34 40v32 M44 47v18 M54 33v46 M64 23v66 M74 42v28 M84 34v44 M94 45v22 M104 51v10 M114 54v4 M124 51v10 M134 42v28 M144 29v54 M154 12v88 M164 32v48 M174 42v28 M184 26v60 M194 4v104 M204 19v74 M214 34v44 M224 47v18 M234 41v30 M244 24v64 M254 36v40 M264 47v18 M274 51v10 M284 45v22 M294 37v38 M304 47v18 M314 52v8 M324 54v4 M334 55v2"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <nav aria-label="On this page">
+      <p>On this page</p>
+      <ul>
+        <li><a href="#start">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4m4-9v14m5-17v20m5-15v10m4-8v6"/></svg>
+          Get started
+        </a></li>
+        <li><a href="#subscriptions">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>
+          Subscriptions
+        </a></li>
+        <li><a href="#privacy">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V8a5 5 0 0 1 10 0v2m-5 4v3"/></svg>
+          Privacy policy
+        </a></li>
+        <li><a href="#support">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 7 9-7"/></svg>
+          Support
+        </a></li>
+      </ul>
+    </nav>
+    <main id="content" tabindex="-1">
+      <section id="start" aria-labelledby="start-title" tabindex="-1">
+        <h2 id="start-title">Transcribe a recording</h2>
+        <ol>
+          <li>Select <strong>Choose audio or video</strong> and open a file saved on your device. If it’s in cloud storage, download a copy first.</li>
+          <li>Pick a language or use <strong>Auto-detect</strong>. Turn on <strong>Identify speakers</strong> to label voices. If you know how many people spoke, set the speaker count.</li>
+          <li>Select <strong>Transcribe</strong> and keep Vidrick open. When it finishes, check names, quotes and speaker changes against the recording. Edit the text before opening <strong>Insights</strong> for a summary, key points and action items.</li>
+          <li>Choose <strong>Export</strong> to save plain text (TXT) or captions (SRT or VTT). Pick the folder where you want to keep the file.</li>
+        </ol>
+        <p class="tip"><strong>Export before closing Vidrick.</strong> Your working transcript and edits stay in memory. Vidrick keeps no history of past transcripts.</p>
+      </section>
+
+      <section id="subscriptions" aria-labelledby="plans-title" tabindex="-1">
+        <h2 id="plans-title">Trial and subscriptions</h2>
+        <p>Your seven-day Professional trial starts with your first App Store download. It ends without a charge. Reinstalling the app won’t restart the trial.</p>
+        <p>After the trial, you need a monthly plan to start a new transcript. You can still edit and export a transcript that’s already open.</p>
+        <h3>Start or change a plan</h3>
+        <p>Open <strong>Membership</strong> to see your access and local prices. If you subscribe during the trial, the trial ends and Apple charges you as soon as you confirm. Paid plans renew monthly until canceled.</p>
+        <p>To switch plans or cancel, choose <strong>Manage subscriptions</strong> in Vidrick or <a href="https://apps.apple.com/account/subscriptions">open your Apple subscriptions</a>.</p>
+        <h3>Restore a purchase</h3>
+        <p>Connect to the internet and sign in to the App Store with the Apple Account you used to subscribe. In <strong>Membership</strong>, select <strong>Restore purchases</strong>. Apple subscriptions and Windows plans are separate. If you’re unsure which plan you have, <a href="#support">contact support</a> before buying again.</p>
+      </section>
+
+      <section id="privacy" aria-labelledby="privacy-title" tabindex="-1">
+        <h2 id="privacy-title">Privacy policy</h2>
+        <p>This policy covers Vidrick AI Transcriber for iPhone, iPad and Mac. You can use the app without creating a Vidrick account.</p>
+        <h3>What stays on your device</h3>
+        <p>Vidrick uses models included in the app to transcribe recordings, match speakers and produce Insights. This processing works offline. The app does not send your recordings, transcripts, voice matches or Insights to Vidrick, Apple or an external AI service. It does not track you or send analytics to Vidrick.</p>
+        <h3>What Vidrick keeps and how to delete it</h3>
+        <p>Vidrick excludes temporary audio from backups and removes it after processing. If the app closes unexpectedly, it checks for and removes leftover temporary audio the next time you open it.</p>
+        <p>To discard the current transcript and edits, choose <strong>New</strong> and confirm <strong>Clear transcript</strong>. To keep a copy, export it first. Clearing a transcript leaves the original recording and saved exports in place. Delete those files from the folders or storage services where you saved them.</p>
+        <p>File providers, keyboards and backups may sync information according to your settings. To keep files and typing local, choose on-device storage and an on-device keyboard and review your backup settings.</p>
+        <h3>What Apple handles</h3>
+        <p>Apple processes purchases, billing and restores. Vidrick uses Apple’s StoreKit service to verify the date of your first download and your subscription status on your device. Verifying access may require a connection. Buying and restoring purchases require internet access.</p>
+        <p>Opening policy or subscription links takes you to the relevant website or Apple service. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> for details about how Apple handles your information.</p>
+        <h3>What you share by email</h3>
+        <p>Contacting support is optional. If you email Vidrick, we receive your email address and the message and attachments you choose to send. We use them to respond to your request. You can <a href="#support">email support</a> to ask about your information or request deletion of a support message.</p>
+      </section>
+
+      <section id="support" aria-labelledby="support-title" tabindex="-1">
+        <h2 id="support-title">Contact support</h2>
+        <p>For help with the app, a subscription or a privacy request, email Vidrick.</p>
+        <a class="email" href="mailto:support@vidrickai.com">support@vidrickai.com</a>
+        <p>For technical issues, include your device type, operating system, app version and what happened. Please leave out recordings, transcripts, passwords and payment details.</p>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span>Vidrick AI Transcriber</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
