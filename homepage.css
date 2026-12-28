@@ -108,9 +108,25 @@ body.marketing-home{background:radial-gradient(ellipse at 80% 5%,#10334b 0,trans
 .marketing-home .feedback-copy h3{font-size:27px;line-height:1.2;letter-spacing:-.03em}
 .marketing-home .feedback-copy p{font-size:14px;line-height:1.7;max-width:630px}
 .marketing-home .feedback-actions p{font-size:11px}
-.mac-development{border-top:1px solid #28516c;padding-top:18px;margin-top:22px;scroll-margin-top:120px}
-.marketing-home .mac-development h4{font-size:14px;font-weight:600;color:#b5e3ff;margin:0 0 8px;line-height:1.5}
-.marketing-home .mac-development p{font-size:13px;line-height:1.7;margin:0;color:#a4bbcd}
+.apple-update{display:grid;grid-template-columns:auto 1fr auto;gap:10px 24px;align-items:center;margin-top:34px;padding-top:34px;border-top:1px solid #203b50;scroll-margin-top:110px}
+.apple-update img{grid-row:1/4;align-self:start}
+.apple-heading h3{font-size:clamp(21px,2.1vw,27px);letter-spacing:-.03em;line-height:1.2;margin:8px 0 0;text-wrap:balance}
+.apple-update p{grid-column:2;max-width:670px;margin:0;font-size:14px;line-height:1.7;color:#adc1d2}
+.apple-update .apple-compatibility{color:#91adc2;font-size:12px}
+.apple-details{grid-area:1/3/4/4;color:#b5e3ff;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:4px;line-height:1.65}
+.apple-details:hover{color:#80d9ff}
+@media(max-width:980px){
+  .apple-update{grid-template-columns:auto 1fr;column-gap:16px}
+  .apple-update img{grid-row:1;width:58px;height:auto;align-self:center}
+  .apple-update p,.apple-details{grid-area:auto/1/auto/-1}
+  .apple-details{justify-self:start}
+}
+@media(max-width:480px){
+  .apple-update{column-gap:12px;padding-top:26px;scroll-margin-top:90px}
+  .apple-update img{width:46px}
+  .apple-update .eyebrow{font-size:9px;letter-spacing:.06em}
+  .apple-heading h3{font-size:19px}
+}
 .marketing-home .pricing-section{padding-top:0}
 .marketing-home .pricing-grid{gap:20px}
 .marketing-home .price-card{padding:28px;border-radius:16px;background:#0b1c2b;backdrop-filter:none;box-shadow:none}
