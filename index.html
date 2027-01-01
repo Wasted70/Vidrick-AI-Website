@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=2026-10-05">
-  <link rel="stylesheet" href="homepage.css?v=2026-12-31-ios12">
+  <link rel="stylesheet" href="homepage.css?v=ios12-live-android">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="Vidrick AI Transcriber for Windows, iPhone and iPad">
   <meta property="og:description" content="Transcribe interviews, identify speakers and get summaries right on your device. Try Professional free for 7 days.">
@@ -58,7 +58,7 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "Vidrick AI Transcriber",
-    "softwareVersion": "1.1",
+    "softwareVersion": "1.2",
     "applicationCategory": "MultimediaApplication",
     "operatingSystem": ["iOS 17 or later", "iPadOS 17 or later"],
     "url": "https://vidrickai.com/#iphone-ipad",
@@ -94,7 +94,11 @@
           <a class="app-store-badge" href="https://apps.apple.com/app/id6853261514" aria-label="Download Vidrick for iPhone and iPad on the App Store"><img src="assets/download-on-the-app-store.svg" width="144" height="48" alt="Download on the App Store"></a>
         </div>
         <p class="trial-note">Try Professional free for 7 days. No automatic charge.</p>
-        <p class="platform-note"><a class="text-link" href="#film">Watch the film <span aria-hidden="true">▸</span></a><a href="#mac-development"><span class="development-dot" aria-hidden="true"></span>Mac in review <span aria-hidden="true">↓</span></a></p>
+        <p class="platform-note">
+          <a class="text-link" href="#film">Watch the film <span aria-hidden="true">▸</span></a>
+          <a href="#mac-development"><span class="development-dot" aria-hidden="true"></span>Mac in review <span aria-hidden="true">↓</span></a>
+          <a href="#android-development"><span class="development-dot" aria-hidden="true"></span>Android in development <span aria-hidden="true">↓</span></a>
+        </p>
       </div>
       <figure class="hero-visual">
         <div class="screenshot-frame hero-shot"><img src="assets/transcribe-versionless.png" width="1810" height="1644" alt="Vidrick desktop app showing local transcription settings and automatic speaker identification" fetchpriority="high"></div>
@@ -217,14 +221,17 @@
           <h3 id="ios-heading">Vidrick for iPhone and iPad</h3>
         </div>
         <p>Get a transcript with speaker labels, a summary, and action items right on your device. With iOS 26 or iPadOS 26 or later, turn on background transcription to keep working in other apps.</p>
-        <p class="ios-preview"><strong>Coming soon in iOS 1.2</strong> Vidrick will group consecutive lines from the same speaker into short passages. You’ll see fewer repeated speaker labels during long answers. Tap a passage to edit the original timed lines.</p>
+        <p class="ios-release"><strong>Vidrick 1.2 is live on iOS and iPadOS</strong> Vidrick now groups consecutive lines from the same speaker into short passages, so you see fewer repeated labels during long answers. Tap a passage to edit the original timed lines.</p>
         <p class="platform-detail">Requires iOS 17 or iPadOS 17 or later. Your free 7-day Professional trial starts with your first download and ends without a charge. A subscription is required to start new transcripts after the trial.</p>
         <div class="apple-details">
           <a class="button button-secondary" href="https://apps.apple.com/app/id6853261514">View on the App Store <span aria-hidden="true">↗</span></a>
           <a href="apple-support.html#subscriptions">Apple trial and privacy details <span aria-hidden="true">→</span></a>
         </div>
-        <p id="mac-development" class="mac-status"><strong>Vidrick for Mac</strong> is still awaiting App Store review. It requires a Mac with Apple silicon and macOS 14 or later.</p>
       </section>
+      <div class="platform-status">
+        <p id="mac-development"><strong>Vidrick for Mac</strong> is still awaiting App Store review. It requires a Mac with Apple silicon and macOS 14 or later.</p>
+        <p id="android-development"><strong>Vidrick for Android</strong> is in development. We’re building it to transcribe recordings directly on your device.</p>
+      </div>
       <section id="unified-licensing" class="platform-update" aria-labelledby="licensing-heading">
         <svg class="platform-icon" width="76" height="76" viewBox="0 0 76 76" fill="none" aria-hidden="true" focusable="false">
           <rect x="1" y="1" width="74" height="74" rx="17" fill="#0e273c" stroke="#28516c"/>
@@ -240,7 +247,7 @@
           <h3 id="licensing-heading">One subscription across your devices</h3>
         </div>
         <p>We’re still working on a way to use one paid Vidrick subscription across Windows, Mac, iPhone, iPad and Android. Your recordings and transcripts stay on your device.</p>
-        <p class="platform-detail">Apple and Windows subscriptions will remain separate in iOS 1.2.</p>
+        <p class="platform-detail">Apple and Windows subscriptions are still separate.</p>
       </section>
       <aside id="feedback" class="feedback-callout" aria-labelledby="feedback-heading">
         <div class="feedback-copy"><div class="eyebrow">Help shape what’s next</div><h3 id="feedback-heading">Actively developed and updated.<br>Open to your feedback.</h3><p>Bug reports, feature ideas, and what’s working well—we welcome all feedback and use it to guide improvements.</p>
